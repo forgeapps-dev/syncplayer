@@ -4,9 +4,17 @@
 
 A timeline-based playback hub. Multiple tracks routed to multiple outputs, all synced to one seek position. The user never touches a mouse once they press play.
 
+Video split across multiple monitors. 
+
+Monitor configuration as video wall
+
 ---
 
 ## Core Architecture
+
+### todo
+
+- [ ] redesign for industrial use cases
 
 ```
 ControlWindow (PySide6)
